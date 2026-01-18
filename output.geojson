@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.058,
+              36.753,
+              0
+            ],
+            [
+              3.0595,
+              36.754,
+              0
+            ],
+            [
+              3.0605,
+              36.7535,
+              0
+            ],
+            [
+              3.058,
+              36.753,
+              0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Zone Example"
+      }
+    }
+  ]
+}
